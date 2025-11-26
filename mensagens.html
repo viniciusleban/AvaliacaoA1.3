@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leban Prestadora | Orçamentos</title>
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body onload="listarMensagens()">
+    <header class="bg-secondary d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+        <a href="index.html" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-dark text-decoration-none">
+            <svg class="bi me-2" width="40" height="32">
+                <use xlink:href="#bootstrap" />
+            </svg>
+            <img width="200" height="60" src="img/logo.png" alt="Logo">
+        </a>
+        <ul class="nav nav-pills">
+            <li class="nav-item me-2 btn-padrao"><a href="index.html" class="btn btn-light">Inicio</a></li>
+            <li class="nav-item me-2 btn-padrao"><a href="servicos.html" class="btn btn-light">Serviços</a></li>
+            <li class="nav-item me-2 btn-padrao"><a href="clientes.html" class="btn btn-light">Clientes</a></li>
+            <li class="nav-item me-2 btn-padrao"><a href="contato.html" class="btn btn-light">Contato</a></li>
+            <li class="nav-item me-2 btn-padrao"><a href="sobrenos.html" class="btn btn-light">Quem somos</a></li>
+            <li class="nav-item dropdown me-2 btn-padrao">
+                <a class="btn btn-light dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    Mais
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="orcamentos.html">Visualizar Orçamentos</a></li>
+                    <li><a class="dropdown-item active" href="mensagens.html">Mensagens de Contato</a></li>
+                </ul>
+            </li>
+        </ul>
+    </header>
+    <div class="container-fluid my-3">
+        <h2 class="text-center mb-2">Painel de Mensagens Recebidas</h2>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover table-bordered caption-top">
+                <caption>Lista de mensagens enviadas pelo formulário de contato</caption>
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Nome</th>
+                        <th scope="col">E-mail</th>
+                        <th scope="col">Mensagem</th>
+                        <th scope="col">Lançamento</th>
+						<th scope="col" colspan="2" class="text-center">Status da Mensagem</th>
+                    </tr>
+                </thead>
+                <tbody id="tabela"></tbody>
+            </table>
+        </div>
+    </div>
+    <div id="mensagem-flutuante"></div>
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Leban Prestadora de Serviços. Todos os direitos reservados. Desenvolvido por Vinicius Leban</p>
+        <a id="whatsapp-botao" target="_blank"
+            href="https://api.whatsapp.com/send?phone=5549998129988&text=Ola,%20gostaria%20de%20solicitar%20um%20or%C3%A7amento!">
+            <img src="img/WhatsApp.webp" class="whatsapp-icone">
+        </a>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

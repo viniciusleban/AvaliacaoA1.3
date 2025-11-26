@@ -1,0 +1,97 @@
+html {
+    height: 100%;
+}
+
+body {
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
+    padding-bottom: 70px;
+}
+
+footer {
+    position: absolute;
+    bottom: 0; 
+    left: 0;
+    width: 100%;
+}
+
+.btn-padrao {
+  background-color: var(--bs-white) !important;
+  margin-bottom: 3rem !important;
+  border-radius: 0.5rem !important;
+  box-shadow: 0 .125rem .25rem rgba(0,0,0,.075) !important;
+  transition: all 0.2s; 
+}
+
+.btn-padrao:hover {
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.15) !important; 
+  transform: translateY(-1px);
+}
+
+.card-img-top {
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-img-carousel {
+  height: 550px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+  border-radius: 5px;
+}
+.card-img-exemplos {
+  height: 350px;
+  width: 350px;
+  object-fit: cover;
+}
+
+.foto-cliente {
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+}
+
+.foto-funcionario {
+  height: 150px;
+  width: 150px;
+  object-fit: cover;
+}
+
+.whatsapp-icone {
+  width: 50px;
+  height: auto;
+}
+
+#whatsapp-botao {
+  position: fixed;
+  bottom: 10px;
+  right: 20px;
+}
+
+#mensagem-flutuante {
+  display: none; 
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  padding: 15px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: opacity 0.5s ease-in-out;
+  opacity: 0;
+}
+
+.sucesso {
+  background-color: #4CAF50;
+}
+
+.erro {
+  background-color: #f44336;
+}

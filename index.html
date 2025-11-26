@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Leban Prestadora | Home</title>
+	<link rel="icon" type="image/x-icon" href="img/favicon.ico">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+	<main class="main-content">
+		<header class="bg-secondary d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+			<a href="index.html"
+				class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-dark text-decoration-none">
+				<svg class="bi me-2" width="40" height="32">
+					<use xlink:href="#bootstrap" />
+				</svg>
+				<img width="200" height="60" src="img/logo.png" alt="Logo">
+			</a>
+			<ul class="nav nav-pills">
+				<li class="nav-item me-2 btn-padrao"><a href="index.html" class="btn btn-primary"
+						aria-current="page">Inicio</a></li>
+				<li class="nav-item me-2 btn-padrao"><a href="servicos.html" class="btn btn-light">Serviços</a></li>
+				<li class="nav-item me-2 btn-padrao"><a href="clientes.html" class="btn btn-light">Clientes</a></li>
+				<li class="nav-item me-2 btn-padrao"><a href="contato.html" class="btn btn-light">Contato</a></li>
+				<li class="nav-item me-2 btn-padrao"><a href="sobrenos.html" class="btn btn-light">Quem somos</a></li>
+				<li class="nav-item dropdown me-2 btn-padrao">
+					<a class="btn btn-light dropdown-toggle" href="#" id="navbarDropdown" role="button"
+						data-bs-toggle="dropdown" aria-expanded="false">
+						Mais
+					</a>
+					<ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<li><a class="dropdown-item" href="orcamentos.html">Visualizar Orçamentos</a></li>
+						<li><a class="dropdown-item" href="mensagens.html">Mensagens de Contato</a></li>
+					</ul>
+				</li>
+			</ul>
+		</header>
+
+		<div class="container my-5">
+			<div class="row justify-content-center">
+				<div class="col-md-8">
+					<div id="carrossel" class="carousel slide" data-bs-ride="carousel">
+						<div class="carousel-indicators">
+							<button type="button" data-bs-target="#carrossel" data-bs-slide-to="0" class="active"
+								aria-current="true" aria-label="Slide 1"></button>
+							<button type="button" data-bs-target="#carrossel" data-bs-slide-to="1"
+								aria-label="Slide 2"></button>
+							<button type="button" data-bs-target="#carrossel" data-bs-slide-to="2"
+								aria-label="Slide 3"></button>
+						</div>
+						<div class="carousel-inner">
+							<div class="carousel-item active">
+								<img class="d-block w-100 card-img-carousel" src="img/slide1.webp" alt="First slide">
+								<div class="carousel-caption d-none d-md-block">
+									<h5>Pintura Residencial Interna</h5>
+									<p>Ambientes renovados com cores que inspiram. Qualidade e cuidado em cada detalhe.
+									</p>
+								</div>
+							</div>
+							<div class="carousel-item">
+								<img class="d-block w-100 card-img-carousel" src="img/slide2.jpeg" alt="Second slide">
+								<div class="carousel-caption d-none d-md-block">
+									<h5>Pintura de Fachadas</h5>
+									<p>Proteção e beleza para o exterior da sua casa. Mude o visual e aumente o valor do
+										seu imóvel.</p>
+								</div>
+							</div>
+							<div class="carousel-item">
+								<img class="d-block w-100 card-img-carousel" src="img/slide3.jpg" alt="Third slide">
+								<div class="carousel-caption d-none d-md-block">
+									<h5>Pintura de Portas e Janelas</h5>
+									<p>Acabamentos perfeitos para renovar os detalhes do seu lar. Durabilidade e
+										elegância.</p>
+								</div>
+							</div>
+						</div>
+						<button class="carousel-control-prev" type="button" data-bs-target="#carrossel"
+							data-bs-slide="prev">
+							<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+							<span class="visually-hidden">Previous</span>
+						</button>
+						<button class="carousel-control-next" type="button" data-bs-target="#carrossel"
+							data-bs-slide="next">
+							<span class="carousel-control-next-icon" aria-hidden="true"></span>
+							<span class="visually-hidden">Next</span>
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+   		<div id="mensagem-flutuante"></div>
+	</main>
+	<footer class="bg-dark text-white text-center py-3">
+		<p>&copy; 2025 Leban Prestadora de Serviços. Todos os direitos reservados. Desenvolvido por Vinicius Leban
+		</p>
+		<a id="whatsapp-botao" target="_blank"
+			href="https://api.whatsapp.com/send?phone=5549998129988&text=Ola,%20gostaria%20de%20solicitar%20um%20or%C3%A7amento!">
+			<img src="img/WhatsApp.webp" class="whatsapp-icone">
+		</a>
+	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
